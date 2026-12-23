@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dc88a94906f38443adf314eb0ce2034a",
+    "content-hash": "8b52028f206efc5927ababad68aded73",
     "packages": [
         {
             "name": "contenir/contenir-asset",
@@ -500,16 +500,16 @@
         },
         {
             "name": "contenir/contenir-seo",
-            "version": "v0.11.0",
+            "version": "v0.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/contenir/contenir-seo.git",
-                "reference": "c1daaa3608bdd9a47716998421438c7d421a9fdc"
+                "reference": "73288f731fd109e3d28995187b04b172f0121af4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/contenir/contenir-seo/zipball/c1daaa3608bdd9a47716998421438c7d421a9fdc",
-                "reference": "c1daaa3608bdd9a47716998421438c7d421a9fdc",
+                "url": "https://api.github.com/repos/contenir/contenir-seo/zipball/73288f731fd109e3d28995187b04b172f0121af4",
+                "reference": "73288f731fd109e3d28995187b04b172f0121af4",
                 "shasum": ""
             },
             "require": {
@@ -588,7 +588,7 @@
                 "issues": "https://github.com/contenir/contenir-seo/issues",
                 "source": "https://github.com/contenir/contenir-seo"
             },
-            "time": "2026-11-19T21:55:31+00:00"
+            "time": "2026-12-23T01:34:58+00:00"
         },
         {
             "name": "contenir/contenir-site-token",

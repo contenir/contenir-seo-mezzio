@@ -8,6 +8,7 @@ use Contenir\Preview\InvalidPreview;
 use Contenir\Preview\Mezzio\PreviewMiddleware;
 use Contenir\Preview\Mezzio\TargetMatcher;
 use Contenir\Preview\PreviewEntry;
+use Contenir\Seo\Inspect\InspectAnswer;
 use Contenir\Seo\Mezzio\SeoMiddleware;
 use Override;
 use Psr\Http\Message\ResponseFactoryInterface;
@@ -80,13 +81,11 @@ final readonly class InspectMiddleware implements MiddlewareInterface
 
         $page = $this->seo->process($request, $handler);
 
-        return $this->json(200, [
-            'status'       => $page->getStatusCode(),
-            'robotsHeader' => $page->hasHeader(SeoMiddleware::HEADER)
-                ? $page->getHeaderLine(SeoMiddleware::HEADER)
-                : null,
-            ...HeadReader::read((string) $page->getBody()),
-        ]);
+        return $this->json(200, InspectAnswer::of(
+            $page->getStatusCode(),
+            $page->hasHeader(SeoMiddleware::HEADER) ? $page->getHeaderLine(SeoMiddleware::HEADER) : null,
+            (string) $page->getBody(),
+        ));
     }
 
     /**
