@@ -6,6 +6,14 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.15.0] - 2026-12-23
+
+### Changed
+
+- `/api/seo/inspect` answers with contenir-seo's `Inspect\InspectAnswer`, so every adapter gives the CMS's SEO check the
+  same JSON. `Inspect\HeadReader` moved to contenir-seo as `Contenir\Seo\Inspect\HeadReader`; this package's copy is
+  removed. Requires `contenir/contenir-seo` ^0.12.
+
 ## [0.14.0] - 2026-11-20
 
 ### Added
